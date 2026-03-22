@@ -1,0 +1,19 @@
+{
+  "source_channels": [
+    "@example_news_channel",
+    "@another_investment_channel"
+  ],
+  "keywords": [
+    "삼성전자",
+    "비트코인",
+    "금리",
+    "나스닥",
+    "ETF"
+  ],
+  "settings": {
+    "case_sensitive": false,
+    "highlight_char": "⭐",
+    "min_message_length": 10,
+    "send_source_info": true
+  }
+}
