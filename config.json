@@ -14,6 +14,7 @@
     "case_sensitive": false,
     "highlight_char": "⭐",
     "min_message_length": 10,
-    "send_source_info": true
+    "send_source_info": true,
+    "config_path": "/home/user/test/data"
   }
 }

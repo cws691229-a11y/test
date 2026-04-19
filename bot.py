@@ -30,6 +30,12 @@ def load_config() -> dict:
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
         config = json.load(f)
 
+    # 저장 폴더 경로 확인 및 생성
+    config_path = config.get("settings", {}).get("config_path")
+    if config_path and not os.path.exists(config_path):
+        os.makedirs(config_path, exist_ok=True)
+        print(f"[알림] 저장 폴더 생성: {config_path}")
+
     return config
 
 
